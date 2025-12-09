@@ -1,0 +1,5 @@
+{
+  "name": "LIWA Safety Admin Dashboard",
+  "description": "A comprehensive command center for PNP and safety authorities to monitor, verify, and respond to incidents in real-time. Features AI-powered analysis, map visualization, and high-contrast accessible design.",
+  "requestFramePermissions": []
+}
